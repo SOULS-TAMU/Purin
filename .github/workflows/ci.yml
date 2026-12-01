@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - uses: SOULS-TAMU/Ohagi/.github/actions/source-quality@bdd278e9633990e879c5fdefc0c4da2fa5d47298
+      - uses: SOULS-TAMU/Ohagi/.github/actions/source-quality@3f204f57f9ac8ed4320747eb28eafd93427c23ff
 
   tests:
     name: ${{ matrix.os }} / Python ${{ matrix.python }} / JAX ${{ matrix.jax }}
